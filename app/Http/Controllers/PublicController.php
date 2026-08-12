@@ -7,4 +7,12 @@ use Illuminate\Http\Request;
 class PublicController extends Controller
 {
     //
+    public function home() {
+        return view('welcome');
+    }
+
+    public function utente() {
+
+        return view('utente');
+    }
 }
