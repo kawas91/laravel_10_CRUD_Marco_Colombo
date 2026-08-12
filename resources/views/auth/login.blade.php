@@ -19,6 +19,7 @@
         <div class="row justify-content-center align-content-center">
             <div class="col-12 bg-body-secondary rounded shadow">
                 <form class="m-3" method="POST" action="{{route('login')}}">
+                    @csrf
                     <div class="mb-3">
                         <label for="email" class="form-label">Email</label>
                         <input type="email" name="email" class="form-control" id="email">
