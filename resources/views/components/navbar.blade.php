@@ -11,6 +11,10 @@
                     <a class="nav-link active" aria-current="page" href="{{route('home')}}">Home</a>
                 </li>
 
+                <li class="nav-item">
+                    <a class="nav-link" href="{{route('article.index')}}">Articoli</a>
+                </li>
+
                 @guest
                     <li class="nav-item">
                         <a class="nav-link" href="{{route('login')}}">Login</a>
@@ -21,6 +25,9 @@
                 @endguest
 
                 @auth
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{route('article.create')}}">Crea Articolo</a>
+                    </li>
                     <li class="nav-item">
                         <form 
                             action="{{route('logout')}}" 

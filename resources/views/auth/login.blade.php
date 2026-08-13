@@ -8,12 +8,8 @@
         </div>
     </div>
 
-    <div class="container my-2">
-        <div class="row">
-            <x-displayMessage/>
-            <x-displayError/>
-        </div>
-    </div>
+    <x-displayMessage />
+    <x-displayError />
 
     <div class="container my-5">
         <div class="row justify-content-center align-content-center">

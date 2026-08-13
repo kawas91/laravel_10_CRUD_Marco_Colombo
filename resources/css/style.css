@@ -5,3 +5,7 @@ h1 {
 .vh-50 {
     height: 50vh;
 }
+
+.w-100px {
+    width: 100px;
+}
